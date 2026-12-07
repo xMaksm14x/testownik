@@ -14,7 +14,7 @@
   },
   {
     "text": "Przedstawiony schemat zmian w funkcjonowaniu grupy NIE ILUSTRUJE konsekwencji wynikających z prawa",
-    "image": "images/pytanie_23.png",
+    "image": "images/schemat_funkcjonowanie_grupy.png",
     "options": [
       "równowagi poznawczej",
       "dysonansu społecznego",
@@ -23,5 +23,478 @@
       "efektu"
     ],
     "correctIndices": [1, 2, 3, 4]
+  },
+  {
+    "text": "Twierdzenie, że utrwaleniu ulegają skojarzenia bodźca z reakcją, gdy towarzyszy im stan przyjemności, zadowolenia, satysfakcji - stanowi część prawa ...",
+    "options": [
+      "Brehma",
+      "równowagi poznawczej Heidera",
+      "reaktancji Feistingera",
+      "efektu Thorndike'a",
+      "oporności psychologicznej Heidera"
+    ],
+    "correctIndices": [3]
+  },
+  {
+    "text": "Zaradność ruchowa człowieka w życiu codziennym to ...",
+    "options": [
+      "wydolność",
+      "kondycja fizyczna",
+      "sprawność fizyczna",
+      "motoryczność",
+      "rozwój fizyczny"
+    ],
+    "correctIndices": [2]
+  },
+  {
+    "text": "Nagradzanie może mieć charakter ...",
+    "options": [
+      "dodania bodźca pozytywnego",
+      "usunięcia bodźca negatywnego",
+      "braku reakcji",
+      "utrzymania bodźca negatywnego",
+      "dodania bodźca negatywnego",
+      "usunięcia bodźca pozytywnego"
+    ],
+    "correctIndices": [0, 1]
+  },
+  {
+    "text": "HRF oznacza...",
+    "options": [
+      "sprawność fizyczną warunkującą zdrowie",
+      "zdrowotną sprawność fizyczną",
+      "utrzymywaną (od hold) sprawność fizyczną",
+      "sportową sprawność fizyczną",
+      "pokazową sprawność fizyczną",
+      "specjalną sprawność fizyczną"
+    ],
+    "correctIndices": [0, 1]
+  },
+  {
+    "text": "PRF oznacza...",
+    "options": [
+      "specjalną sprawność fizyczną",
+      "sprawność fizyczną ukierunkowaną na osiągnięcia",
+      "zdrowotną sprawność fizyczną",
+      "pokazową sprawność fizyczną",
+      "ogólną sprawność fizyczną",
+      "sprawność fizyczną warunkującą zdrowie"
+    ],
+    "correctIndices": [1]
+  },
+  {
+    "text": "Poziomem reakcji na bodźce wychowawcze jest ...",
+    "options": [
+      "kompromis",
+      "internalizacja",
+      "identyfikacja",
+      "porozumienie",
+      "uleganie",
+      "akceptacja",
+      "ugoda"
+    ],
+    "correctIndices": [1, 2, 4]
+  },
+  {
+    "text": "PRF, to skrótowa nazwa (akronim) koncepcji sprawności fizycznej utworzona ze słów:...",
+    "options": [
+      "Promotion Related Fitness",
+      "Past Related Fitness",
+      "Paste Related Fitness",
+      "Performance Report Fitness",
+      "Performance Related Fitness"
+    ],
+    "correctIndices": [4]
+  },
+  {
+    "text": "Stała dyspozycja do zachowań wobec czegoś lub kogoś co jest znane i wywołuje uczucia, to ...",
+    "options": [
+      "postawa",
+      "reaktywność",
+      "charakter",
+      "osobowość",
+      "temperament"
+    ],
+    "correctIndices": [0]
+  },
+  {
+    "text": "Utrwalone w systemie nerwowym programy kolejnego kurczenia poszczególnych partii mięśniowych, uruchamiane wolą jednostki w określonych sytuacjach to...",
+    "options": [
+      "predyspozycje motoryczne",
+      "cechy motoryczne",
+      "umiejętności motoryczne",
+      "zdolności motoryczne",
+      "sprawność fizyczna",
+      "uwarunkowania motoryczne"
+    ],
+    "correctIndices": [2]
+  },
+  {
+    "text": "Autorami terminu postawa (w znaczeniu socjo-psychologicznym) byli ...",
+    "options": [
+      "William Thomas",
+      "Florian Znaniecki",
+      "Edward Lee Thorndike",
+      "Fritz Heider",
+      "Edgara Skinera",
+      "Leon Festinger"
+    ],
+    "correctIndices": [0, 1]
+  },
+  {
+    "text": "Podporządkowanie się oddziaływaniom zewnętrznym motywowane pragnieniem upodobnienia się do osoby wywierającej wpływ to reakcja na bodźce wychowawcze nazywana ...",
+    "options": [
+      "integrowaniem",
+      "konsolidowaniem",
+      "identyfikacją",
+      "internalizacją",
+      "uleganiem"
+    ],
+    "correctIndices": [2]
+  },
+  {
+    "text": "Na czym polega reaktywność organizmu człowieka na bodźce?",
+    "options": [
+      "Na zdolności organizmu do reagowania wyłącznie na bodźce o dużej intensywności.",
+      "Na zdolności organizmu do utrzymywania niezmiennego poziomu funkcjonowania niezależnie od bodźców.",
+      "Na zdolności organizmu do odbierania bodźców i odpowiadania na nie zmianami w swoim funkcjonowaniu.",
+      "Na występowaniu zmian w organizmie wyłącznie pod wpływem wysiłku fizycznego."
+    ],
+    "correctIndices": [2]
+  },
+  {
+    "text": "Skłonność do usuwania przykrych napięć spowodowanych niezgodnością docierających do człowieka informacji z obrazem jego osoby, stanowi element teorii ...",
+    "options": [
+      "efektu Thorndike'a",
+      "dysonansu poznawczego Feistingera",
+      "prawa oporności psychologicznej Brehma",
+      "reaktancji Feistingera",
+      "równowagi poznawczej Heidera"
+    ],
+    "correctIndices": [1]
+  },
+  {
+    "text": "Ogólnopedagogiczne zasady uczenia się ruchów...",
+    "options": [
+      "konceptualizacji",
+      "humanizacji",
+      "stopniowania trudności",
+      "prospekcji",
+      "systematyczności",
+      "indywidualizacji",
+      "dywersyfikacji"
+    ],
+    "correctIndices": [2, 4, 5]
+  },
+  {
+    "text": "Przedstawiony schemat obrazuje trening, w którym z perspektywy jego efektywności przerwy pomiędzy kolejnymi obciążeniami (pracą) są:",
+    "image": "images/schemat_przerwy_treningowe_a.png",
+    "options": [
+      "nie mają wpływu na efektywność",
+      "optymalne",
+      "zbyt krótkie",
+      "zbyt długie"
+    ],
+    "correctIndices": [2]
+  },
+  {
+    "text": "Do zmian zachodzących pod wpływem ruchu w układzie kostnym, zaliczymy ...",
+    "options": [
+      "innerwacja szkieletu",
+      "poprawa składu chemicznego kości",
+      "smuklenie szkieletu",
+      "zwiększanie liczby połączeń stawowych kości",
+      "poprawa struktury beleczek kostnych",
+      "przyśpieszenie procesu rozrostu kośćca",
+      "zwiększenie ilości substancji zbitej"
+    ],
+    "correctIndices": [1, 4, 6]
+  },
+  {
+    "text": "Klasyczny model zmiany postaw Kurta Lewina zawierał etap ...",
+    "options": [
+      "rozwoju",
+      "zamrażania",
+      "stabilizacji",
+      "koncentracji",
+      "zmiany",
+      "wdrożenia",
+      "rozmrażania"
+    ],
+    "correctIndices": [1, 4, 6]
+  },
+  {
+    "text": "Układem organizmu ponoszącym największe straty w wyniku hipokinezji, zwłaszcza w początkowych etapach ontogenezy jest układ ...",
+    "options": [
+      "mięśniowy",
+      "nerwowy",
+      "kostny",
+      "sercowo-naczyniowy",
+      "oddechowy"
+    ],
+    "correctIndices": [0]
+  },
+  {
+    "text": "Do metod oddziaływań wychowawczych zaliczymy ...",
+    "options": [
+      "promowanie",
+      "perswazję",
+      "wskazywanie",
+      "karanie",
+      "modelowanie",
+      "korygowanie",
+      "nagradzanie",
+      "wzmacnianie"
+    ],
+    "correctIndices": [1, 3, 4, 6, 7]
+  },
+  {
+    "text": "Dostrzeżony przez jednostkę zamiar ograniczenia jej swobody w wyborze poglądów lub zachowań wywołujący odruchową niechęć do proponowanych rozwiązań, nosi nazwę ...",
+    "options": [
+      "reaktancji Feistingera",
+      "równowagi poznawczej Heidera",
+      "prawa reaktancji Brehma",
+      "prawa oporności psychologicznej Brehma",
+      "oporności psychologicznej Heidera",
+      "efektu Thorndike'a"
+    ],
+    "correctIndices": [2]
+  },
+  {
+    "text": "HRF, to skrótowa nazwa (akronim) koncepcji sprawności fizycznej utworzona ze słów:...",
+    "options": [
+      "Hell-Raiser Fitness",
+      "Home Related Fitness",
+      "Hair-Raising Fitness",
+      "Heal Related Fitness",
+      "Health Related Fitness"
+    ],
+    "correctIndices": [4]
+  },
+  {
+    "text": "Zaprezentowany schemat zmian zachodzących w funkcjonowania grupy NIE ILUSTRUJE konsekwencji wynikających z prawa",
+    "image": "images/schemat_funkcjonowanie_grupy.png",
+    "options": [
+      "Fritza Heidera",
+      "Leona Festingera",
+      "Edwarda Thorndike'a",
+      "Jacka Brehma"
+    ],
+    "correctIndices": [1, 2, 3]
+  },
+  {
+    "text": "Sformułowanie, że procesy odnowy biologicznej zachodzą w organizmie z pewną nadwyżką, która pozwala gromadzić rezerwy energetyczne i zaspokajać potrzeby budulcowe organizmu, opisuje prawo ...",
+    "options": [
+      "wszelkiego ćwiczenia",
+      "superkompensacji",
+      "rozwoju sprawności",
+      "nadregeneracji",
+      "nadwyżki restytucyjnej",
+      "reaktancji"
+    ],
+    "correctIndices": [1, 3, 4]
+  },
+  {
+    "text": "Która z poniższych cech jest charakterystyczna dla fazy koordynacji ogólnej w procesie uczenia się ruchów według Meinela?",
+    "options": [
+      "Automatyzacja czynności ruchowej i koncentracja na jej celu.",
+      "Brak płynności, harmonii i rytmu ruchu oraz nadmierne zaangażowanie funkcjonalne organizmu.",
+      "Precyzyjne wykonanie ruchu w zmiennych warunkach.",
+      "Samodzielne wykrywanie i eliminowanie drobnych błędów technicznych."
+    ],
+    "correctIndices": [1]
+  },
+  {
+    "text": "Zewnętrzna akceptacja sugerowanych poglądów lub zachowań ze względu na oczekiwaną nagrodę lub karę to reakcja na bodźce wychowawcze nazywana ...",
+    "options": [
+      "wzmocnieniem",
+      "internalizacją",
+      "integrowaniem",
+      "identyfikacją",
+      "konsolidowaniem",
+      "uleganiem"
+    ],
+    "correctIndices": [5]
+  },
+  {
+    "text": "Cechy i właściwości nauczyciela warunkujące wpływ na wychowanka możemy poklasyfikować na ...",
+    "options": [
+      "współśrodowiskowe i pozaśrodowiskowe",
+      "zdezintegrowane i skupione",
+      "zewnątrzpochodne i wewnątrzpochodne",
+      "zintegrowane i odseparowane",
+      "fizyczne i psychiczne"
+    ],
+    "correctIndices": [4]
+  },
+  {
+    "text": "Do komponentów postawy zaliczymy ...",
+    "options": [
+      "trwałość",
+      "uczucia",
+      "wiedzę",
+      "zachowania",
+      "wydolność",
+      "umiejętności",
+      "doświadczenie"
+    ],
+    "correctIndices": [1, 2, 3]
+  },
+  {
+    "text": "Ogół wszelkich zjawisk związanych z wykonywaniem przez człowieka ruchów nazywamy:...",
+    "options": [
+      "aktywnością ruchową",
+      "kinezjologią",
+      "antropomotoryką",
+      "metodyką",
+      "aktywnością fizyczną",
+      "motorycznością"
+    ],
+    "correctIndices": [5]
+  },
+  {
+    "text": "Przedstawiony schemat funkcjonowania grupy ilustruje konsekwencje wynikające z prawa",
+    "image": "images/schemat_funkcjonowanie_grupy.png",
+    "options": [
+      "Leona Festingera",
+      "Edwarda Thorndike'a",
+      "Jacka Brehma",
+      "Fritza Heidera"
+    ],
+    "correctIndices": [3]
+  },
+  {
+    "text": "Chłop polski w Europie i Ameryce (ang. The Polish Peasant in Europe and America) to socjologiczna analiza losów wiejskich emigrantów polskich w Ameryce autorstwa ...",
+    "options": [
+      "Edgara Skinera",
+      "Williama Thomasa",
+      "Floriana Znanieckiego",
+      "Władysława Osmolskiego",
+      "Macieja Demela",
+      "Zygmunta Gilewicza"
+    ],
+    "correctIndices": [1, 2]
+  },
+  {
+    "text": "Jak, zgodnie z teorią warunkowania instrumentalnego, odczucie zadowolenia związane z wykonaniem określonej czynności wpływa na przyszłe zachowanie?",
+    "options": [
+      "Zmniejsza prawdopodobieństwo powtórzenia tej czynności.",
+      "Nie ma wpływu na przyszłe zachowanie.",
+      "Powoduje automatyczne i trwałe utrwalenie zachowania.",
+      "Zwiększa prawdopodobieństwo powtórzenia tej czynności w podobnych warunkach."
+    ],
+    "correctIndices": [3]
+  },
+  {
+    "text": "Do zmian zachodzących pod wpływem ruchu w układzie oddechowym, zaliczymy ...",
+    "options": [
+      "poprawa wymiany gazowej z krwią obwodową",
+      "wyższa rezerwa wentylacyjna",
+      "mniejsza absorpcja tlenu przez krew",
+      "płytszy oddech przy przyśpieszonym rytmie",
+      "niższa rezerwa wentylacyjna",
+      "głębszy oddech przy spowolnionym rytmie",
+      "wzrost pojemności życiowej płuc"
+    ],
+    "correctIndices": [0, 1, 5, 6]
+  },
+  {
+    "text": "Jaką rolę pełnią zdolności motoryczne w przedstawionej na wykładzie strukturze motoryczności?",
+    "options": [
+      "Są wyłącznie genetycznie uwarunkowanymi cechami morfologicznymi organizmu.",
+      "Stanowią bezpośredni, obserwowalny wynik wykonania czynności ruchowej.",
+      "Są teoretycznymi konstruktami grupującymi predyspozycje o wspólnym podłożu fizjologicznym i motorycznym.",
+      "Są wyuczonymi programami ruchowymi zapisanymi w układzie nerwowym."
+    ],
+    "correctIndices": [2]
+  },
+  {
+    "text": "Zespół najbardziej pożądanych cech osobowości jednostki, do którego zmierzamy przez całokształt oddziaływań edukacyjnych, to ...",
+    "options": [
+      "ideał wychowawczy",
+      "treść wychowania",
+      "środek wychowawczy",
+      "czynnik wychowania",
+      "koncepcja systemu wychowania"
+    ],
+    "correctIndices": [0]
+  },
+  {
+    "text": "Do zmian zachodzących pod wpływem ruchu w układzie mięśniowym, zaliczymy ...",
+    "options": [
+      "wzrost grubości włókien mięśniowych",
+      "wzrost skurczowego ciśnienia spoczynkowego",
+      "wyższa kapilaryzacja",
+      "istotne zmiany proporcji włókien szybko i wolno kurczliwych",
+      "wzrost zawartości fosfokreatyny w mięśniach",
+      "wzrost liczby komórek mięśniowych",
+      "zmniejszenie natlenowania krwi"
+    ],
+    "correctIndices": [0, 2, 4]
+  },
+  {
+    "text": "Na przedstawionym schemacie punkt/ty odpowiadający/e zjawisku superkompensacji oznaczone są cyfrą/ami ...",
+    "image": "images/schemat_wydolnosc_trening.png",
+    "options": [
+      "wszystkie",
+      "6",
+      "1",
+      "4",
+      "3",
+      "5",
+      "żaden z przedstawionych",
+      "2"
+    ],
+    "correctIndices": [5]
+  },
+  {
+    "text": "Postulat, że człowiek utrzymuje harmonię między uznawanymi wartościami a postawą wobec zjawisk, rzeczy lub osób będących ich nośnikami, stanowi element teorii ...",
+    "options": [
+      "równowagi poznawczej Heidera",
+      "reaktancji Brehma",
+      "oporności psychologicznej Brehma",
+      "efektu Thorndike'a",
+      "oporności psychologicznej Heidera"
+    ],
+    "correctIndices": [0]
+  },
+  {
+    "text": "Zespół stałych właściwości i procesów psychofizycznych, odróżniających daną jednostkę od innych, wpływających na organizację jej zachowania (stałość: w nabywaniu i porządkowaniu doświadczeń, wiadomości i sprawności, w reagowaniu emocjonalnym, w stosunkach z innymi ludźmi, w wyborze celów i wartości) to ...",
+    "options": [
+      "postawa",
+      "typ psychologiczny",
+      "charakter",
+      "temperament",
+      "typ konstytucjonalny",
+      "osobowość"
+    ],
+    "correctIndices": [5]
+  },
+  {
+    "text": "Do metod kształtowania zdolności motorycznych (kondycyjnych) zaliczymy...",
+    "options": [
+      "metodę przerywaną - powtórzeniową",
+      "metodę przerywaną - stałą",
+      "metodę ciągłą - zmienną",
+      "metodę przerywaną - interwałową",
+      "metodę ciągłą - stałą",
+      "metodę ciągłą - powtórzeniową"
+    ],
+    "correctIndices": [0, 2, 3, 4]
+  },
+  {
+    "text": "Na przedstawionym schemacie punkt/ty odpowiadający/e poziomowi homeostazy ludzkiego organizmu oznaczone są cyfrą/ami ...",
+    "image": "images/schemat_wydolnosc_trening.png",
+    "options": [
+      "3",
+      "1",
+      "żaden z przedstawionych",
+      "4",
+      "6",
+      "2",
+      "wszystkie",
+      "5"
+    ],
+    "correctIndices": [3]
   }
 ]
