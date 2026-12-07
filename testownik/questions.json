@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Do wewnątrzpochodnych cech i właściwości nauczyciela warunkujących wpływ na wychowanka zaliczamy ...",
+    "options": [
+      "pozycję społeczną",
+      "rozmiary ciała",
+      "wiarygodność",
+      "atrakcyjność",
+      "pomysłowość",
+      "siłę fizyczną",
+      "władzę"
+    ],
+    "correctIndices": [2, 3, 4]
+  },
+  {
+    "text": "Przedstawiony schemat zmian w funkcjonowaniu grupy NIE ILUSTRUJE konsekwencji wynikających z prawa",
+    "image": "images/pytanie_23.png",
+    "options": [
+      "równowagi poznawczej",
+      "dysonansu społecznego",
+      "oporności psychologicznej",
+      "reaktancji",
+      "efektu"
+    ],
+    "correctIndices": [1, 2, 3, 4]
+  }
+]
