@@ -325,7 +325,7 @@
       "zintegrowane i odseparowane",
       "fizyczne i psychiczne"
     ],
-    "correctIndices": [4]
+    "correctIndices": [2]
   },
   {
     "text": "Do komponentów postawy zaliczymy ...",
@@ -445,7 +445,7 @@
       "żaden z przedstawionych",
       "2"
     ],
-    "correctIndices": [5]
+    "correctIndices": [1, 5]
   },
   {
     "text": "Postulat, że człowiek utrzymuje harmonię między uznawanymi wartościami a postawą wobec zjawisk, rzeczy lub osób będących ich nośnikami, stanowi element teorii ...",
@@ -496,5 +496,384 @@
       "5"
     ],
     "correctIndices": [3]
+  },
+  {
+    "text": "Przedstawiony schemat funkcjonowania grupy ilustruje konsekwencje wynikające z prawa",
+    "image": "images/schemat_funkcjonowanie_grupy.png",
+    "options": [
+      "reaktancji",
+      "oporności psychologicznej",
+      "dysonansu społecznego",
+      "efektu",
+      "równowagi poznawczej"
+    ],
+    "correctIndices": [4]
+  },
+  {
+    "text": "Ogólnopedagogiczne zasady uczenia się ruchów...",
+    "options": [
+      "konceptualizacji",
+      "trwałości efektów",
+      "poglądowości",
+      "humanizacji",
+      "świadomości"
+    ],
+    "correctIndices": [1, 2, 4]
+  },
+  {
+    "text": "Do grupy predyspozycji morfologiczno-strukturalnych Szopa, Mleczko i Żak zaliczyli:",
+    "options": [
+      "masa tłuszczu (Fat Mass)",
+      "obwód mięśni",
+      "temperament",
+      "masę ciała szczupłego (Lean Body Mass)",
+      "szybkość pojedynczego ruchu",
+      "gibkość",
+      "proporcje dźwigni kostnych"
+    ],
+    "correctIndices": [0, 1, 3, 6]
+  },
+  {
+    "text": "Aprobata oddziaływań z uwagi na zgodność ich treści z uznawanym systemem wartości to reakcja na bodźce wychowawcze nazywana ...",
+    "options": [
+      "integrowaniem",
+      "uleganiem",
+      "konsolidowaniem",
+      "internalizacją",
+      "identyfikacją"
+    ],
+    "correctIndices": [3]
+  },
+  {
+    "text": "Do metod oddziaływań wychowawczych zaliczymy ...",
+    "options": [
+      "korygowanie",
+      "wzmacnianie",
+      "nagradzanie",
+      "stawianie zadań",
+      "modelowanie",
+      "perswazję"
+    ],
+    "correctIndices": [1, 2, 3, 4, 5]
+  },
+  {
+    "text": "Karanie, może mieć charakter ... ...",
+    "options": [
+      "usunięcia bodźca pozytywnego",
+      "usunięcia bodźca negatywnego",
+      "dodania bodźca pozytywnego",
+      "braku reakcji",
+      "utrzymania bodźca negatywnego",
+      "dodania bodźca negatywnego"
+    ],
+    "correctIndices": [0, 5]
+  },
+  {
+    "text": "Wpływanie na postawę, może prowadzić do występowania zmian postawy. Proces kształtowania postawy może przybierać formę ...",
+    "options": [
+      "analizy postaw",
+      "koegzystencji",
+      "dezintegracji",
+      "kształtowania (od nowa)",
+      "zmiany natężenia",
+      "zmiany kierunku",
+      "syntezy postaw"
+    ],
+    "correctIndices": [3, 4, 5]
+  },
+  {
+    "text": "Zmiany jakie możemy obserwować w zachowaniu wychowanków, wywołane oddziaływaniem czynników wychowawczych, mogą przybrać postać ...",
+    "options": [
+      "internalizacji",
+      "poddania",
+      "konfliktu pokoleń",
+      "ulegania",
+      "identyfikacji",
+      "konfrontacji",
+      "buntu"
+    ],
+    "correctIndices": [0, 3, 4]
+  },
+  {
+    "text": "Stronami stosunku wychowawczego są ...",
+    "options": [
+      "pedagog w poradni",
+      "dyrektor szkoły",
+      "wychowawca",
+      "uczeń",
+      "nauczyciel",
+      "psycholog w poradni",
+      "woźny",
+      "wychowanek"
+    ],
+    "correctIndices": [2, 3, 4, 7]
+  },
+  {
+    "text": "Jakie mogą być następstwa zbyt częstego powtarzania intensywnych obciążeń treningowych, zgodnie z przedstawionym modelem superkompensacji?",
+    "options": [
+      "Stopniowe obniżanie zdolności wysiłkowej wskutek niedostatecznej regeneracji.",
+      "Stały wzrost zdolności wysiłkowej bez względu na czas odpoczynku.",
+      "Przyspieszenie regeneracji niezależnie od intensywności wysiłku.",
+      "Całkowity brak reakcji organizmu na kolejne obciążenia."
+    ],
+    "correctIndices": [0]
+  },
+  {
+    "text": "Komponentem postawy jest komponent:...",
+    "options": [
+      "społeczny",
+      "intelektualny (wiedza)",
+      "indywidualny",
+      "motoryczny",
+      "emocjonalny",
+      "behawioralny",
+      "socjologiczny"
+    ],
+    "correctIndices": [1, 4, 5]
+  },
+  {
+    "text": "Grupami predyspozycji motorycznych wskazanymi przez Szopę, Mleczko i Żaka były ...",
+    "options": [
+      "predyspozycje energetyczne",
+      "predyspozycje wysiłkowe",
+      "predyspozycje morfologiczno-strukturalne",
+      "predyspozycje sportowe",
+      "predyspozycje mentalne"
+    ],
+    "correctIndices": [0, 2]
+  },
+  {
+    "text": "Proces uczenia się ruchów uwarunkowany jest...",
+    "options": [
+      "poziomem dojrzałości organizmu",
+      "poziomem uzdolnień motorycznych",
+      "zasobem umiejętności ruchowych",
+      "siłą woli",
+      "odpornością na stres",
+      "odpornością na ból",
+      "ilorazem inteligencji"
+    ],
+    "correctIndices": [0, 1, 2]
+  },
+  {
+    "text": "Względnie elementarne cechy morfologiczne i strukturalne, w znacznym stopniu uwarunkowane genetycznie i możliwe do pomiaru za pomocą metod specyficznych dla nauk podstawowych to ...",
+    "options": [
+      "uzdolnienia motoryczne",
+      "zdolności motoryczne",
+      "uwarunkowania motoryczne",
+      "cechy motoryczne",
+      "predyspozycje motoryczne"
+    ],
+    "correctIndices": [4]
+  },
+  {
+    "text": "Model zmiany postaw Kurta Lewina został uzupełniony przez Edgara H. Scheina o etap ...",
+    "options": [
+      "wywołania niezadowolenia",
+      "wdrożenia",
+      "koncentracji",
+      "rozmrażania",
+      "zamrażania"
+    ],
+    "correctIndices": [0]
+  },
+  {
+    "text": "Komponent wchodzący w skład postawy nazywany jest ...",
+    "options": [
+      "behawioralnym",
+      "twórczym",
+      "poznawczym",
+      "kreatywnym",
+      "egzystencjalnym",
+      "utrwalonym",
+      "emocjonalnym"
+    ],
+    "correctIndices": [0, 2, 6]
+  },
+  {
+    "text": "Na czym polega metoda analityczna nauczania ruchu?",
+    "options": [
+      "Na wielokrotnym wykonywaniu całej czynności bez ingerencji nauczyciela.",
+      "Na uczeniu ruchu wyłącznie poprzez obserwację i naśladowanie.",
+      "Na naprzemiennym stosowaniu ćwiczeń o wysokiej i niskiej intensywności.",
+      "Na dzieleniu złożonej czynności ruchowej na części, ich opanowywaniu i stopniowym łączeniu w całość."
+    ],
+    "correctIndices": [3]
+  },
+  {
+    "text": "Do zmian zachodzących pod wpływem ruchu w układzie nerwowym, zaliczymy ...",
+    "options": [
+      "wzmocnienie mechanizmów czucia proprioreceptorowego",
+      "wzrost szybkości przewodzenia impulsów nerwowych",
+      "przyśpieszenie dojrzewania układu nerwowego",
+      "wzrost liczby komórek mięśniowych",
+      "wzrost ilości serotoniny",
+      "wzrost liczby komórek nerwowych",
+      "zmniejszenie liczby połączeń nerwowych",
+      "zmniejszenie grubości osłonki mielinowej"
+    ],
+    "correctIndices": [0, 1, 2, 4]
+  },
+  {
+    "text": "Które stwierdzenie najlepiej opisuje zasadę funkcjonalnej adaptacji organizmu do aktywności fizycznej (zasada Rouxa)?",
+    "options": [
+      "Kształt narządu określa jego funkcję a funkcja kształtuje narząd.",
+      "Regularna aktywność fizyczna wywołuje jednakowe zmiany we wszystkich układach organizmu.",
+      "Zmiany adaptacyjne występują wyłącznie w okresie wzrastania organizmu.",
+      "Budowa i funkcjonowanie narządów nie zależą od sposobu ich wykorzystywania."
+    ],
+    "correctIndices": [0]
+  },
+  {
+    "text": "Do metod nauczania czynności ruchowych zaliczymy metodę ...",
+    "options": [
+      "analityczną",
+      "syntetyczną",
+      "powtórzeniową",
+      "kompleksową (mieszaną)",
+      "prób i błędów"
+    ],
+    "correctIndices": [0, 1, 3]
+  },
+  {
+    "text": "Warunkiem niezbędnym do wywołania przez czynnik ruchu zmian w układzie oddechowym jest ...",
+    "options": [
+      "nieprzekraczanie umiarkowanej intensywności ćwiczeń",
+      "praca poniżej tętna 130",
+      "odbieranie bodźców o rosnącym natężeniu",
+      "odpowiedni poziom ATP w mięśniach",
+      "łączenie treningu wytrzymałościowego z treningiem siłowym",
+      "odbieranie bodźców o ponadprogowej intensywności"
+    ],
+    "correctIndices": [5]
+  },
+  {
+    "text": "Twierdzenie, że rozwijają się i doskonalą tylko te narządy i czynności, które są ćwiczone, których rozwój jest pobudzany ciągłym strumieniem bodźców, nosi nazwę prawa ...",
+    "options": [
+      "wszelkiego ćwiczenia",
+      "integralności",
+      "superkompensacji",
+      "nadwyżki regeneracyjnej",
+      "reaktancji"
+    ],
+    "correctIndices": [0]
+  },
+  {
+    "text": "Przedstawiony schemat obrazuje trening, w którym z perspektywy jego efektywności przerwy pomiędzy kolejnymi obciążeniami (pracą) są:",
+    "image": "images/schemat_przerwy_treningowe_b.png",
+    "options": [
+      "zbyt długie",
+      "zbyt krótkie",
+      "nie mają wpływu na efektywność",
+      "optymalne"
+    ],
+    "correctIndices": [0]
+  },
+  {
+    "text": "Do aktywnych metod przekazywania wiedzy nie należy ...",
+    "options": [
+      "\"burza mózgów\"",
+      "metoda wielokrotnych powtórzeń",
+      "\"śnieżna kula\"",
+      "metoda metaplanu",
+      "dyskusja okrągłego stołu"
+    ],
+    "correctIndices": [1]
+  },
+  {
+    "text": "Do zmian zachodzących pod wpływem ruchu w układzie krwionośnym, zaliczymy ...",
+    "options": [
+      "wzrost pojemności minutowej serca",
+      "obniżenie tętna spoczynkowego",
+      "wzrost skurczowego ciśnienia spoczynkowego",
+      "zwężenie światła naczyń krwionośnych",
+      "zwiększenie objętości krwi zalegającej w układzie trawienia",
+      "zmniejszenie natlenowania krwi",
+      "wzrost pojemności wyrzutowej",
+      "wzrost objętości krwi, liczby erytrocytów"
+    ],
+    "correctIndices": [0, 1, 6, 7]
+  },
+  {
+    "text": "Nabyta w wyniku indywidualnych doświadczeń zdolność do wykonywania zautomatyzowanej i energetycznie oszczędnej czynności ruchowej, to ...",
+    "options": [
+      "działalność ruchowa",
+      "technika ruchu",
+      "nawyk ruchowy",
+      "forma ruchu",
+      "obraz ruchu"
+    ],
+    "correctIndices": [2]
+  },
+  {
+    "text": "Grupami predyspozycji motorycznych wskazanymi przez Szopę, Mleczko i Żaka były ...",
+    "options": [
+      "predyspozycje energetyczne",
+      "predyspozycje koordynacyjne",
+      "predyspozycje psychiczne",
+      "predyspozycje sportowe",
+      "predyspozycje mentalne"
+    ],
+    "correctIndices": [0, 1, 2]
+  },
+  {
+    "text": "Przedstawiony schemat obrazuje trening, którego konsekwencją jest ...",
+    "image": "images/schemat_przerwy_treningowe_a.png",
+    "options": [
+      "wejście w okres BPS",
+      "przetrenowanie",
+      "progresowanie",
+      "niedotrenowanie"
+    ],
+    "correctIndices": [1]
+  },
+  {
+    "text": "Do zmian zachodzących pod wpływem ruchu w układzie więzadłowo-stawowym, zaliczymy ...",
+    "options": [
+      "wzrost zakresu ruchu w stawach",
+      "ograniczenie zakresu ruchów w stawach",
+      "zmniejszenie grubości więzadeł",
+      "wzrost elastyczności więzadeł i ścięgien",
+      "skrócenie długości więzadeł",
+      "zwiększenie grubości więzadeł",
+      "wypłaszczenie powierzchni stawowych"
+    ],
+    "correctIndices": [0, 3, 5]
+  },
+  {
+    "text": "Stopień zaawansowania danego osobnika w rozwoju; stan dojrzałości poszczególnych układów organizmu w kolejnych etapach ontogenezy można wyrazić przy pomocy ...",
+    "options": [
+      "testów sprawności",
+      "wieku metrykalnego",
+      "wieku biologicznego",
+      "długości i mas",
+      "wieku rozwojowego",
+      "wieku kalendarzowego"
+    ],
+    "correctIndices": [2, 4]
+  },
+  {
+    "text": "Co oznacza prawo wszelkiego ćwiczenia?",
+    "options": [
+      "Systematyczne pobudzanie określonych narządów i czynności sprzyja ich rozwojowi i doskonaleniu.",
+      "Rozwój organizmu zależy wyłącznie od czynników genetycznych.",
+      "Każdy bodziec ruchowy prowadzi do trwałych zmian przystosowawczych.",
+      "Wszystkie narządy rozwijają się jednakowo, niezależnie od aktywności fizycznej."
+    ],
+    "correctIndices": [0]
+  },
+  {
+    "text": "Zmiana postawy może przyjmować charakter ...",
+    "options": [
+      "unikania postawy",
+      "zmiany kierunku z negatywnego na pozytywny",
+      "zmiany natężenia przejawiania się postaw, z bardziej doobrej na mniej dobrą",
+      "zmiany kierunku z pozytywnego na negatywny",
+      "\"zamrożenia\" postaw",
+      "kasowania postaw",
+      "zmiany natężenia przejawiania się postaw, ze złej na na jeszcze gorszą",
+      "przestawienia postawy"
+    ],
+    "correctIndices": [1, 2, 3, 6]
   }
 ]
