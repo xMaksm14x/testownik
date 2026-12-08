@@ -7,10 +7,23 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Testownik" />
   <title>Testownik</title>
+
+  <!-- PostHog Analytics (EU Cloud) -->
+  <script>
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group identify setPersonProperties setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags resetGroups onFeatureFlags addFeatureFlagsHandler onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+
+    posthog.init("phc_B72AnbY2hqirabdGo5E8r8sPGLCYgQY3R6UNbZauEtYh", {
+      api_host: "https://eu.i.posthog.com",
+      person_profiles: "always",
+      capture_pageview: true
+    });
+  </script>
+
   <style>
     :root {
       --bg: #0f1115;
       --card: #1a1d24;
+      --card-hover: #222630;
       --text: #f3f4f6;
       --muted: #9ca3af;
       --border: #2a2f3a;
@@ -18,6 +31,7 @@
       --blue-tint: rgba(37, 99, 235, 0.22);
       --green: #16a34a;
       --red: #dc2626;
+      --amber: #f59e0b;
     }
 
     * {
@@ -41,38 +55,225 @@
       max-width: 600px;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
+    }
+
+    /* Ekran startowy */
+    .start-screen {
+      margin: auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .start-header {
+      text-align: center;
+      margin-bottom: 6px;
+    }
+
+    .start-header h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+
+    .start-subtitle {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .mode-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--card);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+    }
+
+    .mode-btn:hover:not(:disabled) {
+      background: var(--card-hover);
+      border-color: var(--blue);
+    }
+
+    .mode-btn:disabled {
+      opacity: 0.4;
+      cursor: default;
+    }
+
+    .mode-title {
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+
+    .mode-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .mode-badge {
+      font-size: 13px;
+      font-weight: 700;
+      color: #93c5fd;
+      background: var(--blue-tint);
+      padding: 6px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .mode-badge.star {
+      color: #fcd34d;
+      background: rgba(245, 158, 11, 0.18);
+    }
+
+    .text-link-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 13px;
+      cursor: pointer;
+      padding: 6px;
+      align-self: center;
+    }
+
+    .text-link-btn:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    /* Pasek statusu i postępu */
+    .status-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
     }
 
     .status-bar {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 12px 16px;
+      padding: 10px 14px;
       font-size: 15px;
       font-weight: 600;
       font-variant-numeric: tabular-nums;
     }
 
+    .status-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
     .score { color: #4ade80; }
 
+    .icon-btn {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      width: 30px;
+      height: 30px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      cursor: pointer;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    .icon-btn:hover {
+      color: var(--text);
+      border-color: var(--muted);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 5px;
+      background: var(--card);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--blue), #60a5fa);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    /* Karta pytania */
     .question-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 20px;
+      padding: 18px 20px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
+    }
+
+    .question-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
     }
 
     .question-text {
       font-size: 19px;
       font-weight: 600;
       line-height: 1.4;
+      flex: 1;
+    }
+
+    .star-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      width: 36px;
+      height: 36px;
+      min-width: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      line-height: 1;
+      color: var(--muted);
+      cursor: pointer;
+      transition: color 0.15s, border-color 0.15s, background 0.15s;
+    }
+
+    .star-btn.active {
+      color: var(--amber);
+      border-color: rgba(245, 158, 11, 0.5);
+      background: rgba(245, 158, 11, 0.12);
+    }
+
+    .mastery-pill {
+      align-self: flex-start;
+      font-size: 12px;
+      font-weight: 600;
+      color: #fcd34d;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
     }
 
     .question-image {
@@ -103,10 +304,11 @@
       border-radius: 8px;
     }
 
+    /* Opcje odpowiedzi */
     .options {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 11px;
     }
 
     .option-btn {
@@ -116,7 +318,7 @@
       color: var(--text);
       border: 1.5px solid var(--border);
       border-radius: 14px;
-      padding: 15px 16px;
+      padding: 14px 16px;
       font-size: 16px;
       line-height: 1.35;
       cursor: pointer;
@@ -124,6 +326,29 @@
       align-items: center;
       gap: 12px;
       transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+    }
+
+    .option-label {
+      flex: 1;
+    }
+
+    .key-hint {
+      display: none;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 6px;
+      min-width: 22px;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .key-hint {
+        display: inline-block;
+      }
     }
 
     .checkbox-dot {
@@ -163,6 +388,12 @@
       color: #fff;
     }
 
+    .option-btn.correct .key-hint,
+    .option-btn.wrong .key-hint {
+      color: rgba(255, 255, 255, 0.8);
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
     .option-btn.correct-missed {
       background: rgba(22, 163, 74, 0.22);
       border: 2px dashed #4ade80;
@@ -194,10 +425,16 @@
 
     .footer-area {
       margin-top: auto;
-      padding-top: 8px;
+      padding-top: 6px;
+    }
+
+    .actions-row {
+      display: flex;
+      gap: 10px;
     }
 
     .primary-btn {
+      flex: 2;
       width: 100%;
       background: var(--blue);
       color: #fff;
@@ -215,6 +452,25 @@
       cursor: default;
     }
 
+    .secondary-btn {
+      flex: 1;
+      width: 100%;
+      background: var(--card);
+      color: var(--muted);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 12px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    .secondary-btn:hover {
+      color: var(--text);
+      border-color: var(--muted);
+    }
+
     .hint {
       text-align: center;
       color: var(--muted);
@@ -226,27 +482,37 @@
       margin: auto 0;
       display: flex;
       flex-direction: column;
-      gap: 20px;
+      gap: 14px;
       text-align: center;
+    }
+
+    .summary h1 {
+      margin: 0;
+      font-size: 26px;
     }
 
     .summary-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 28px 20px;
+      padding: 26px 20px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 8px;
     }
 
     .summary-score {
-      font-size: 28px;
+      font-size: 26px;
       font-weight: 700;
     }
 
+    .summary-sub {
+      font-size: 15px;
+      color: var(--muted);
+    }
+
     .summary-time {
-      font-size: 18px;
+      font-size: 17px;
       color: var(--muted);
       font-variant-numeric: tabular-nums;
     }
@@ -256,6 +522,7 @@
 </head>
 <body>
   <main class="app">
+    <!-- Błąd wczytywania -->
     <section id="error-screen" class="error-box hidden">
       <div class="summary-card">
         <div style="font-weight: 700; font-size: 18px;">Nie udało się wczytać questions.json</div>
@@ -263,33 +530,95 @@
       </div>
     </section>
 
+    <!-- Ekran startowy (wybór trybu) -->
+    <section id="start-screen" class="start-screen hidden">
+      <div class="start-header">
+        <h1>Testownik</h1>
+        <div id="db-info" class="start-subtitle">Ładowanie bazy pytań...</div>
+      </div>
+
+      <button id="mode-all-btn" class="mode-btn">
+        <div>
+          <div class="mode-title">Wszystkie pytania</div>
+          <div class="mode-desc">Pełna baza w losowej kolejności, jedno przejście.</div>
+        </div>
+        <span id="badge-all" class="mode-badge">0</span>
+      </button>
+
+      <button id="mode-exam-btn" class="mode-btn">
+        <div>
+          <div class="mode-title">Egzamin próbny</div>
+          <div class="mode-desc">Losowy zestaw jak na kolokwium próbnym.</div>
+        </div>
+        <span id="badge-exam" class="mode-badge">27</span>
+      </button>
+
+      <button id="mode-mastery-btn" class="mode-btn">
+        <div>
+          <div class="mode-title">Tryb „do skutku”</div>
+          <div class="mode-desc">Błędne pytania wracają i wymagają 2 trafień, aby zniknąć.</div>
+        </div>
+        <span id="badge-mastery" class="mode-badge">∞</span>
+      </button>
+
+      <button id="mode-starred-btn" class="mode-btn" disabled>
+        <div>
+          <div class="mode-title">Trudne pytania</div>
+          <div class="mode-desc">Tylko pytania oznaczone gwiazdką ★.</div>
+        </div>
+        <span id="badge-starred" class="mode-badge star">★ 0</span>
+      </button>
+
+      <button id="clear-stars-btn" class="text-link-btn hidden">Wyczyść zapisane gwiazdki</button>
+    </section>
+
+    <!-- Ekran quizu -->
     <section id="quiz-screen" class="app hidden">
-      <div class="status-bar">
-        <span id="progress">1/1</span>
-        <span class="score">Poprawne: <span id="score">0</span></span>
-        <span id="timer">00:00</span>
+      <div class="status-wrap">
+        <div class="status-bar">
+          <span id="progress">1/1</span>
+          <span class="score"><span id="score-label">Poprawne</span>: <span id="score">0</span></span>
+          <div class="status-right">
+            <span id="timer">00:00</span>
+            <button id="menu-btn" class="icon-btn" title="Menu główne / Reset" aria-label="Menu główne">↺</button>
+          </div>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
       </div>
 
       <div class="question-card">
-        <div id="question-text" class="question-text"></div>
+        <div class="question-head">
+          <div id="question-text" class="question-text"></div>
+          <button id="star-btn" class="star-btn" title="Oznacz jako trudne" aria-label="Oznacz jako trudne">☆</button>
+        </div>
+        <div id="mastery-pill" class="mastery-pill hidden"></div>
         <img id="question-image" class="question-image hidden" alt="Ilustracja do pytania" />
       </div>
 
       <div id="options" class="options"></div>
 
       <div class="footer-area">
-        <button id="check-btn" class="primary-btn" disabled>Sprawdź</button>
-        <div id="hint" class="hint hidden">Dotknij ekranu, aby przejść dalej</div>
+        <div id="actions-row" class="actions-row">
+          <button id="skip-btn" class="secondary-btn" title="Pokaż odpowiedź (zalicza jako błąd)">Pokaż</button>
+          <button id="check-btn" class="primary-btn" disabled>Sprawdź</button>
+        </div>
+        <div id="hint" class="hint hidden">Dotknij ekranu lub naciśnij Spację, aby przejść dalej</div>
       </div>
     </section>
 
+    <!-- Ekran podsumowania -->
     <section id="summary-screen" class="summary hidden">
       <h1>Koniec testu</h1>
       <div class="summary-card">
         <div id="final-score" class="summary-score"></div>
+        <div id="final-sub" class="summary-sub hidden"></div>
         <div id="final-time" class="summary-time"></div>
       </div>
-      <button id="restart-btn" class="primary-btn">Zacznij od początku</button>
+      <button id="retry-wrong-btn" class="primary-btn hidden">Powtórz błędne</button>
+      <button id="restart-btn" class="secondary-btn">Powtórz ten sam tryb</button>
+      <button id="back-to-menu-btn" class="text-link-btn">Wróć do wyboru trybu</button>
     </section>
   </main>
 
@@ -299,32 +628,102 @@
   </div>
 
   <script>
+    const SESSION_KEY = "testownik_session_v3";
+    const STARRED_KEY = "testownik_starred_v1";
+    const ATTEMPTS_KEY = "testownik_attempts_v1";
+    const EXAM_SIZE = 27;
+
     let allQuestions = [];
+    let starredKeys = new Set();
+
+    // Stan aktywnej sesji
+    let currentMode = "all"; // "all" | "exam" | "mastery" | "starred" | "retry"
     let questions = [];
+    let wrongQuestions = [];
     let currentIndex = 0;
-    let selectedIndices = new Set();
+    let totalInSession = 0;
     let score = 0;
+    let attemptsCount = 0;
     let elapsedSeconds = 0;
     let timerId = null;
     let waitingForNext = false;
+    let pendingRequeue = false;
+    let selectedIndices = new Set();
 
+    // Elementy DOM
     const errorScreen = document.getElementById("error-screen");
     const errorMsg = document.getElementById("error-msg");
+    const startScreen = document.getElementById("start-screen");
+    const dbInfoEl = document.getElementById("db-info");
+    const modeAllBtn = document.getElementById("mode-all-btn");
+    const modeExamBtn = document.getElementById("mode-exam-btn");
+    const modeMasteryBtn = document.getElementById("mode-mastery-btn");
+    const modeStarredBtn = document.getElementById("mode-starred-btn");
+    const badgeAllEl = document.getElementById("badge-all");
+    const badgeExamEl = document.getElementById("badge-exam");
+    const badgeStarredEl = document.getElementById("badge-starred");
+    const clearStarsBtn = document.getElementById("clear-stars-btn");
+
     const quizScreen = document.getElementById("quiz-screen");
-    const summaryScreen = document.getElementById("summary-screen");
     const progressEl = document.getElementById("progress");
+    const progressFillEl = document.getElementById("progress-fill");
+    const scoreLabelEl = document.getElementById("score-label");
     const scoreEl = document.getElementById("score");
     const timerEl = document.getElementById("timer");
+    const menuBtn = document.getElementById("menu-btn");
     const questionTextEl = document.getElementById("question-text");
+    const starBtn = document.getElementById("star-btn");
+    const masteryPillEl = document.getElementById("mastery-pill");
     const questionImageEl = document.getElementById("question-image");
     const imageModal = document.getElementById("image-modal");
     const modalImg = document.getElementById("modal-img");
     const optionsEl = document.getElementById("options");
+    const actionsRow = document.getElementById("actions-row");
+    const skipBtn = document.getElementById("skip-btn");
     const checkBtn = document.getElementById("check-btn");
     const hintEl = document.getElementById("hint");
+
+    const summaryScreen = document.getElementById("summary-screen");
     const finalScoreEl = document.getElementById("final-score");
+    const finalSubEl = document.getElementById("final-sub");
     const finalTimeEl = document.getElementById("final-time");
+    const retryWrongBtn = document.getElementById("retry-wrong-btn");
     const restartBtn = document.getElementById("restart-btn");
+    const backToMenuBtn = document.getElementById("back-to-menu-btn");
+
+    // Analityka (PostHog)
+    function isRunningAsPWA() {
+      return window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+    }
+
+    function getCompletedAttempts() {
+      try {
+        return Number(localStorage.getItem(ATTEMPTS_KEY) || 0);
+      } catch {
+        return 0;
+      }
+    }
+
+    function incrementCompletedAttempts() {
+      const next = getCompletedAttempts() + 1;
+      try {
+        localStorage.setItem(ATTEMPTS_KEY, String(next));
+      } catch {}
+      return next;
+    }
+
+    function track(eventName, props = {}) {
+      if (typeof window.posthog !== "undefined") {
+        window.posthog.capture(eventName, {
+          is_pwa: isRunningAsPWA(),
+          ...props
+        });
+      }
+    }
+
+    function getQuestionKey(q) {
+      return `${q.text}||${[...q.options].sort().join("|")}`;
+    }
 
     function shuffle(array) {
       const copy = [...array];
@@ -335,13 +734,151 @@
       return copy;
     }
 
+    function prepareQuestion(q, keepMeta = false) {
+      const indexed = q.options.map((text, idx) => ({
+        text,
+        isCorrect: q.correctIndices.includes(idx)
+      }));
+      const shuffled = shuffle(indexed);
+      return {
+        key: q.key || getQuestionKey(q),
+        text: q.text,
+        image: q.image || "",
+        options: shuffled.map((item) => item.text),
+        correctIndices: shuffled
+          .map((item, idx) => (item.isCorrect ? idx : -1))
+          .filter((idx) => idx !== -1),
+        needed: keepMeta ? q.needed : 1,
+        hadMistake: keepMeta ? Boolean(q.hadMistake) : false
+      };
+    }
+
     function formatTime(sec) {
       const m = String(Math.floor(sec / 60)).padStart(2, "0");
       const s = String(sec % 60).padStart(2, "0");
       return `${m}:${s}`;
     }
 
+    // Gwiazdki (localStorage)
+    function loadStarred() {
+      try {
+        const raw = localStorage.getItem(STARRED_KEY);
+        if (!raw) return;
+        const arr = JSON.parse(raw);
+        if (Array.isArray(arr)) starredKeys = new Set(arr);
+      } catch {}
+    }
+
+    function saveStarred() {
+      try {
+        localStorage.setItem(STARRED_KEY, JSON.stringify([...starredKeys]));
+      } catch {}
+    }
+
+    function updateStarUI(q) {
+      const isStarred = starredKeys.has(q.key);
+      starBtn.textContent = isStarred ? "★" : "☆";
+      starBtn.classList.toggle("active", isStarred);
+    }
+
+    function toggleStar(e) {
+      e.stopPropagation();
+      starBtn.blur();
+      const q = questions[currentIndex];
+      if (!q) return;
+      if (starredKeys.has(q.key)) {
+        starredKeys.delete(q.key);
+      } else {
+        starredKeys.add(q.key);
+      }
+      saveStarred();
+      updateStarUI(q);
+
+      track("question_starred", {
+        question_text: q.text.slice(0, 120),
+        is_starred: starredKeys.has(q.key)
+      });
+    }
+
+    // Sesja (localStorage)
+    function saveSession() {
+      if (quizScreen.classList.contains("hidden") || questions.length === 0) return;
+      const state = {
+        totalDbCount: allQuestions.length,
+        currentMode,
+        questions,
+        wrongQuestions,
+        currentIndex,
+        totalInSession,
+        score,
+        attemptsCount,
+        elapsedSeconds,
+        waitingForNext,
+        pendingRequeue,
+        selectedIndices: [...selectedIndices]
+      };
+      try {
+        localStorage.setItem(SESSION_KEY, JSON.stringify(state));
+      } catch {}
+    }
+
+    function loadSession() {
+      try {
+        const raw = localStorage.getItem(SESSION_KEY);
+        if (!raw) return null;
+        const state = JSON.parse(raw);
+        if (
+          !state ||
+          state.totalDbCount !== allQuestions.length ||
+          !Array.isArray(state.questions) ||
+          state.questions.length === 0 ||
+          state.currentIndex >= state.questions.length
+        ) {
+          clearSession();
+          return null;
+        }
+        return state;
+      } catch {
+        clearSession();
+        return null;
+      }
+    }
+
+    function clearSession() {
+      try {
+        localStorage.removeItem(SESSION_KEY);
+      } catch {}
+    }
+
+    function startTimer() {
+      clearInterval(timerId);
+      timerEl.textContent = formatTime(elapsedSeconds);
+      timerId = setInterval(() => {
+        elapsedSeconds++;
+        timerEl.textContent = formatTime(elapsedSeconds);
+      }, 1000);
+    }
+
+    function showStartScreen() {
+      clearInterval(timerId);
+      quizScreen.classList.add("hidden");
+      summaryScreen.classList.add("hidden");
+      errorScreen.classList.add("hidden");
+      startScreen.classList.remove("hidden");
+
+      const starredList = allQuestions.filter((q) => starredKeys.has(q.key));
+      const examCount = Math.min(EXAM_SIZE, allQuestions.length);
+
+      dbInfoEl.textContent = `Baza zawiera ${allQuestions.length} pytań`;
+      badgeAllEl.textContent = allQuestions.length;
+      badgeExamEl.textContent = examCount;
+      badgeStarredEl.textContent = `★ ${starredList.length}`;
+      modeStarredBtn.disabled = starredList.length === 0;
+      clearStarsBtn.classList.toggle("hidden", starredList.length === 0);
+    }
+
     async function loadQuestions() {
+      loadStarred();
       try {
         const res = await fetch(`./questions.json?v=${Date.now()}`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -349,46 +886,128 @@
         if (!Array.isArray(data) || data.length === 0) {
           throw new Error("Plik JSON jest pusty lub ma zły format.");
         }
-        allQuestions = data;
-        startQuiz();
+        allQuestions = data.map((q) => ({
+          ...q,
+          key: getQuestionKey(q)
+        }));
+
+        const saved = loadSession();
+        if (saved) {
+          currentMode = saved.currentMode || "all";
+          questions = saved.questions;
+          wrongQuestions = saved.wrongQuestions || [];
+          currentIndex = saved.currentIndex;
+          totalInSession = saved.totalInSession || questions.length;
+          score = saved.score || 0;
+          attemptsCount = saved.attemptsCount || 0;
+          elapsedSeconds = saved.elapsedSeconds || 0;
+          waitingForNext = Boolean(saved.waitingForNext);
+          pendingRequeue = Boolean(saved.pendingRequeue);
+          selectedIndices = new Set(saved.selectedIndices || []);
+
+          startScreen.classList.add("hidden");
+          summaryScreen.classList.add("hidden");
+          errorScreen.classList.add("hidden");
+          quizScreen.classList.remove("hidden");
+
+          startTimer();
+          renderQuestion(true);
+        } else {
+          showStartScreen();
+        }
       } catch (err) {
         errorMsg.textContent = `${err.message}. Upewnij się, że otwierasz stronę przez serwer HTTP (np. GitHub Pages albo python -m http.server), a nie bezpośrednio jako plik z dysku.`;
         errorScreen.classList.remove("hidden");
       }
     }
 
-    function startQuiz() {
-      questions = shuffle(allQuestions);
+    function startQuiz(mode, customList = null) {
+      currentMode = mode;
+      let source = customList;
+
+      if (!source) {
+        if (mode === "exam") {
+          source = shuffle(allQuestions).slice(0, Math.min(EXAM_SIZE, allQuestions.length));
+        } else if (mode === "starred") {
+          source = allQuestions.filter((q) => starredKeys.has(q.key));
+        } else {
+          source = allQuestions;
+        }
+      }
+
+      if (!source || source.length === 0) {
+        showStartScreen();
+        return;
+      }
+
+      questions = shuffle(source).map((q) => prepareQuestion(q, false));
+      wrongQuestions = [];
       currentIndex = 0;
+      totalInSession = questions.length;
       score = 0;
+      attemptsCount = 0;
       elapsedSeconds = 0;
       waitingForNext = false;
+      pendingRequeue = false;
+      selectedIndices.clear();
 
-      clearInterval(timerId);
-      timerEl.textContent = "00:00";
-      timerId = setInterval(() => {
-        elapsedSeconds++;
-        timerEl.textContent = formatTime(elapsedSeconds);
-      }, 1000);
-
+      startScreen.classList.add("hidden");
       summaryScreen.classList.add("hidden");
       errorScreen.classList.add("hidden");
       quizScreen.classList.remove("hidden");
-      renderQuestion();
+
+      startTimer();
+      renderQuestion(false);
+      saveSession();
+
+      track("quiz_started", {
+        mode: currentMode,
+        question_count: totalInSession
+      });
     }
 
-    function renderQuestion() {
+    function updateProgressBar() {
+      if (currentMode === "mastery") {
+        progressEl.textContent = `Pozostało: ${questions.length}`;
+        scoreLabelEl.textContent = "Opanowane";
+        scoreEl.textContent = `${score}/${totalInSession}`;
+        const pct = totalInSession > 0 ? (score / totalInSession) * 100 : 0;
+        progressFillEl.style.width = `${pct}%`;
+      } else {
+        progressEl.textContent = `${currentIndex + 1}/${questions.length}`;
+        scoreLabelEl.textContent = "Poprawne";
+        scoreEl.textContent = score;
+        const completed = waitingForNext ? currentIndex + 1 : currentIndex;
+        const pct = questions.length > 0 ? (completed / questions.length) * 100 : 0;
+        progressFillEl.style.width = `${pct}%`;
+      }
+    }
+
+    function renderQuestion(isRestoring = false) {
       const q = questions[currentIndex];
-      waitingForNext = false;
-      selectedIndices.clear();
 
-      checkBtn.disabled = true;
-      checkBtn.classList.remove("hidden");
-      hintEl.classList.add("hidden");
+      if (!isRestoring) {
+        waitingForNext = false;
+        pendingRequeue = false;
+        selectedIndices.clear();
+      }
 
-      progressEl.textContent = `${currentIndex + 1}/${questions.length}`;
-      scoreEl.textContent = score;
+      updateProgressBar();
       questionTextEl.textContent = q.text;
+      updateStarUI(q);
+
+      if (currentMode === "mastery" && q.hadMistake) {
+        const displayNeeded = waitingForNext ? Math.max(q.needed, 0) : q.needed;
+        if (displayNeeded > 0) {
+          masteryPillEl.textContent = `Powtórka — do zaliczenia: ${displayNeeded}`;
+          masteryPillEl.classList.remove("hidden");
+        } else {
+          masteryPillEl.textContent = "Opanowane ✓";
+          masteryPillEl.classList.remove("hidden");
+        }
+      } else {
+        masteryPillEl.classList.add("hidden");
+      }
 
       if (q.image && q.image.trim() !== "") {
         questionImageEl.src = q.image;
@@ -403,17 +1022,33 @@
       q.options.forEach((opt, index) => {
         const btn = document.createElement("button");
         btn.className = "option-btn";
-        btn.innerHTML = `<span class="checkbox-dot"></span><span></span>`;
-        btn.querySelector("span:last-child").textContent = opt;
+        btn.innerHTML = `<span class="checkbox-dot"></span><span class="option-label"></span>${
+          index < 8 ? `<span class="key-hint">${index + 1}</span>` : ""
+        }`;
+        btn.querySelector(".option-label").textContent = opt;
+
+        if (!waitingForNext && selectedIndices.has(index)) {
+          btn.classList.add("selected");
+          btn.querySelector(".checkbox-dot").textContent = "✓";
+        }
 
         btn.addEventListener("click", (e) => {
           if (waitingForNext) return;
           e.stopPropagation();
+          btn.blur();
           toggleOption(index, btn);
         });
 
         optionsEl.appendChild(btn);
       });
+
+      if (waitingForNext) {
+        applyFeedbackUI();
+      } else {
+        checkBtn.disabled = selectedIndices.size === 0;
+        actionsRow.classList.remove("hidden");
+        hintEl.classList.add("hidden");
+      }
     }
 
     function toggleOption(index, btn) {
@@ -428,25 +1063,19 @@
         dot.textContent = "✓";
       }
       checkBtn.disabled = selectedIndices.size === 0;
+      saveSession();
     }
 
-    function checkAnswer(e) {
-      e.stopPropagation();
-      if (waitingForNext || selectedIndices.size === 0) return;
-      waitingForNext = true;
+    function recordWrong(q) {
+      if (!wrongQuestions.some((item) => item.key === q.key)) {
+        wrongQuestions.push(q);
+      }
+    }
 
+    function applyFeedbackUI() {
       const q = questions[currentIndex];
       const correctSet = new Set(q.correctIndices);
       const buttons = optionsEl.querySelectorAll(".option-btn");
-
-      const isExactMatch =
-        selectedIndices.size === correctSet.size &&
-        [...selectedIndices].every((idx) => correctSet.has(idx));
-
-      if (isExactMatch) {
-        score++;
-        scoreEl.textContent = score;
-      }
 
       buttons.forEach((btn, idx) => {
         const dot = btn.querySelector(".checkbox-dot");
@@ -470,32 +1099,181 @@
         }
       });
 
-      checkBtn.classList.add("hidden");
+      actionsRow.classList.add("hidden");
       hintEl.classList.remove("hidden");
+    }
+
+    function processResult(isCorrect, wasSkipped = false) {
+      const q = questions[currentIndex];
+      attemptsCount++;
+
+      track("question_answered", {
+        mode: currentMode,
+        question_text: q.text.slice(0, 120),
+        is_correct: isCorrect,
+        was_skipped: wasSkipped
+      });
+
+      if (currentMode === "mastery") {
+        if (isCorrect) {
+          q.needed = Math.max(0, (q.needed || 1) - 1);
+          if (q.needed === 0) {
+            score++;
+            pendingRequeue = false;
+            if (q.hadMistake) {
+              masteryPillEl.textContent = "Opanowane ✓";
+              masteryPillEl.classList.remove("hidden");
+            }
+          } else {
+            pendingRequeue = true;
+            masteryPillEl.textContent = `Dobrze! Jeszcze ${q.needed}x do opanowania`;
+            masteryPillEl.classList.remove("hidden");
+          }
+        } else {
+          q.hadMistake = true;
+          q.needed = 2;
+          pendingRequeue = true;
+          recordWrong(q);
+          masteryPillEl.textContent = "Wróci za chwilę — do zaliczenia: 2";
+          masteryPillEl.classList.remove("hidden");
+        }
+      } else {
+        if (isCorrect) {
+          score++;
+        } else {
+          recordWrong(q);
+        }
+      }
+
+      updateProgressBar();
+      applyFeedbackUI();
+      saveSession();
+    }
+
+    function checkAnswer(e) {
+      if (e) e.stopPropagation();
+      if (waitingForNext || selectedIndices.size === 0) return;
+      waitingForNext = true;
+
+      const q = questions[currentIndex];
+      const correctSet = new Set(q.correctIndices);
+
+      const isExactMatch =
+        selectedIndices.size === correctSet.size &&
+        [...selectedIndices].every((idx) => correctSet.has(idx));
+
+      processResult(isExactMatch, false);
+    }
+
+    function skipQuestion(e) {
+      if (e) e.stopPropagation();
+      if (waitingForNext) return;
+      skipBtn.blur();
+
+      selectedIndices.clear();
+      waitingForNext = true;
+      processResult(false, true);
     }
 
     function nextQuestion() {
       if (!waitingForNext) return;
-      if (currentIndex + 1 < questions.length) {
-        currentIndex++;
-        renderQuestion();
+
+      if (currentMode === "mastery") {
+        const currentQ = questions.shift();
+        if (pendingRequeue && currentQ.needed > 0) {
+          const refreshed = prepareQuestion(currentQ, true);
+          const offset = 3 + Math.floor(Math.random() * 3); // wraca za 3–5 pytań
+          const insertPos = Math.min(questions.length, offset);
+          questions.splice(insertPos, 0, refreshed);
+        }
+
+        if (questions.length > 0) {
+          currentIndex = 0;
+          renderQuestion(false);
+          saveSession();
+        } else {
+          finishQuiz();
+        }
       } else {
-        finishQuiz();
+        if (currentIndex + 1 < questions.length) {
+          currentIndex++;
+          renderQuestion(false);
+          saveSession();
+        } else {
+          finishQuiz();
+        }
       }
     }
 
     function finishQuiz() {
       clearInterval(timerId);
+      clearSession();
       waitingForNext = false;
-      const percent = Math.round((score / questions.length) * 100);
-      finalScoreEl.textContent = `Wynik: ${score} / ${questions.length} (${percent}%)`;
+
+      const percent = Math.round((score / totalInSession) * 100);
+      const attemptNumber = incrementCompletedAttempts();
+
+      track("quiz_finished", {
+        mode: currentMode,
+        score,
+        total: totalInSession,
+        percent,
+        attempts_count: attemptsCount,
+        elapsed_seconds: elapsedSeconds,
+        attempt_number: attemptNumber
+      });
+
+      if (currentMode === "mastery") {
+        finalScoreEl.textContent = `Opanowano: ${score} / ${totalInSession}`;
+        finalSubEl.textContent = `Łączna liczba odpowiedzi: ${attemptsCount}`;
+        finalSubEl.classList.remove("hidden");
+      } else {
+        finalScoreEl.textContent = `Wynik: ${score} / ${totalInSession} (${percent}%)`;
+        finalSubEl.classList.add("hidden");
+      }
+
       finalTimeEl.textContent = `Czas: ${formatTime(elapsedSeconds)}`;
+
+      if (wrongQuestions.length > 0) {
+        retryWrongBtn.textContent = `Powtórz błędne (${wrongQuestions.length})`;
+        retryWrongBtn.classList.remove("hidden");
+      } else {
+        retryWrongBtn.classList.add("hidden");
+      }
 
       quizScreen.classList.add("hidden");
       summaryScreen.classList.remove("hidden");
     }
 
-    // Powiększanie zdjęcia bez przeskakiwania do kolejnego pytania
+    // Zdarzenia ekranu startowego
+    modeAllBtn.addEventListener("click", () => startQuiz("all"));
+    modeExamBtn.addEventListener("click", () => startQuiz("exam"));
+    modeMasteryBtn.addEventListener("click", () => startQuiz("mastery"));
+    modeStarredBtn.addEventListener("click", () => startQuiz("starred"));
+
+    clearStarsBtn.addEventListener("click", () => {
+      if (confirm("Usunąć wszystkie oznaczenia trudnych pytań (★)?")) {
+        starredKeys.clear();
+        saveStarred();
+        showStartScreen();
+      }
+    });
+
+    // Zdarzenia quizu
+    starBtn.addEventListener("click", toggleStar);
+    checkBtn.addEventListener("click", checkAnswer);
+    skipBtn.addEventListener("click", skipQuestion);
+
+    menuBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      menuBtn.blur();
+      if (confirm("Wrócić do wyboru trybu? Postęp tej sesji zostanie wyzerowany.")) {
+        clearSession();
+        showStartScreen();
+      }
+    });
+
+    // Powiększanie zdjęcia
     questionImageEl.addEventListener("click", (e) => {
       e.stopPropagation();
       modalImg.src = questionImageEl.src;
@@ -511,18 +1289,76 @@
       questionImageEl.classList.add("hidden");
     });
 
-    checkBtn.addEventListener("click", checkAnswer);
-
     document.addEventListener("click", () => {
       if (waitingForNext && imageModal.classList.contains("hidden")) {
         nextQuestion();
       }
     });
 
+    // Klawiatura: 1–8 zaznacza opcje, Enter sprawdza/dalej, Spacja dalej/zamyka modal, Esc zamyka modal
+    document.addEventListener("keydown", (e) => {
+      if (quizScreen.classList.contains("hidden")) return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+      if (e.key === "Escape" && !imageModal.classList.contains("hidden")) {
+        imageModal.classList.add("hidden");
+        return;
+      }
+
+      if (e.code === "Space") {
+        e.preventDefault();
+        if (!imageModal.classList.contains("hidden")) {
+          imageModal.classList.add("hidden");
+        } else if (waitingForNext) {
+          nextQuestion();
+        }
+        return;
+      }
+
+      if (e.key === "Enter") {
+        if (!imageModal.classList.contains("hidden")) {
+          imageModal.classList.add("hidden");
+        } else if (waitingForNext) {
+          e.preventDefault();
+          nextQuestion();
+        } else if (!checkBtn.disabled) {
+          e.preventDefault();
+          checkAnswer();
+        }
+        return;
+      }
+
+      if (!waitingForNext && imageModal.classList.contains("hidden") && e.key >= "1" && e.key <= "8") {
+        const idx = Number(e.key) - 1;
+        const buttons = optionsEl.querySelectorAll(".option-btn");
+        if (buttons[idx]) {
+          e.preventDefault();
+          toggleOption(idx, buttons[idx]);
+        }
+      }
+    });
+
+    // Podsumowanie
+    retryWrongBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      startQuiz("retry", [...wrongQuestions]);
+    });
+
     restartBtn.addEventListener("click", (e) => {
       e.stopPropagation();
-      startQuiz();
+      startQuiz(currentMode === "retry" ? "all" : currentMode);
     });
+
+    backToMenuBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      showStartScreen();
+    });
+
+    // Zapis dokładnego czasu przy wyjściu z karty / zminimalizowaniu apki na iOS
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) saveSession();
+    });
+    window.addEventListener("beforeunload", saveSession);
 
     loadQuestions();
   </script>
